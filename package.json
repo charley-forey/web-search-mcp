@@ -57,7 +57,7 @@
     "franc": "^6.2.0",
     "ioredis": "^5.10.1",
     "jsdom": "^26.1.0",
-    "lru-cache": "^11.2.2",
+    "lru-cache": "^11.5.2",
     "p-queue": "^8.1.0",
     "pdf-parse": "^1.1.1",
     "prom-client": "^15.1.3",
