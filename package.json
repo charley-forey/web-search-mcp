@@ -78,7 +78,7 @@
     "@vitest/coverage-v8": "^2.1.9",
     "eslint": "^10.3.0",
     "eslint-plugin-promise": "^7.3.0",
-    "eslint-plugin-security": "^4.0.0",
+    "eslint-plugin-security": "^4.0.1",
     "prettier": "^3.8.3",
     "tsx": "^4.19.3",
     "typescript": "^5.8.3",
